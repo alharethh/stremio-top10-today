@@ -1,0 +1,14 @@
+{
+  "id": "io.github.alharethh.top10today",
+  "version": "1.0.0",
+  "name": "Top 10 Today",
+  "description": "The 10 most watched films and series today, from Trakt (every streaming service). Updated every morning.",
+  "resources": ["catalog"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    { "type": "movie", "id": "top10-today", "name": "Top 10 Movies Today" },
+    { "type": "series", "id": "top10-today", "name": "Top 10 Series Today" }
+  ],
+  "behaviorHints": { "configurable": false }
+}
