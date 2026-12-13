@@ -16,17 +16,16 @@
    ]
   },
   {
-   "id": "tt35866986",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "How to Rob a Bank",
-   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-   "background": "https://images.metahub.space/background/medium/tt35866986/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "name": "Bad Day",
+   "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
    "releaseInfo": "2026",
-   "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+   "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
    "genres": [
-    "crime",
-    "thriller",
+    "comedy",
     "action"
    ]
   },
@@ -48,6 +47,21 @@
    ]
   },
   {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+   "background": "https://images.metahub.space/background/medium/tt35866986/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "releaseInfo": "2026",
+   "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+   "genres": [
+    "crime",
+    "thriller",
+    "action"
+   ]
+  },
+  {
    "id": "tt33764258",
    "type": "movie",
    "name": "The Odyssey",
@@ -60,33 +74,6 @@
     "adventure",
     "fantasy",
     "action"
-   ]
-  },
-  {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
-   "background": "https://images.metahub.space/background/medium/tt37593192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-   "releaseInfo": "2026",
-   "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-   "genres": [
-    "comedy",
-    "action"
-   ]
-  },
-  {
-   "id": "tt45368240",
-   "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "releaseInfo": "2026",
-   "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "genres": [
-    "documentary"
    ]
   },
   {
@@ -121,16 +108,16 @@
    ]
   },
   {
-   "id": "tt28535715",
+   "id": "tt45368240",
    "type": "movie",
-   "name": "Whalefall",
-   "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
    "releaseInfo": "2026",
-   "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+   "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "genres": [
-    "thriller"
+    "documentary"
    ]
   },
   {
@@ -146,6 +133,20 @@
     "comedy",
     "family",
     "holiday"
+   ]
+  },
+  {
+   "id": "tt1160419",
+   "type": "movie",
+   "name": "Dune",
+   "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+   "background": "https://images.metahub.space/background/medium/tt1160419/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
+   "releaseInfo": "2021",
+   "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+   "genres": [
+    "science-fiction",
+    "adventure"
    ]
   }
  ]

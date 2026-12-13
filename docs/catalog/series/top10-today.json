@@ -31,22 +31,6 @@
    ]
   },
   {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "releaseInfo": "2026",
-   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-   "genres": [
-    "crime",
-    "mystery",
-    "drama",
-    "thriller"
-   ]
-  },
-  {
    "id": "tt12324366",
    "type": "series",
    "name": "Percy Jackson and the Olympians",
@@ -64,46 +48,36 @@
    ]
   },
   {
-   "id": "tt31589662",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Georgie & Mandy's First Marriage",
-   "poster": "https://images.metahub.space/poster/medium/tt31589662/img",
-   "background": "https://images.metahub.space/background/medium/tt31589662/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
-   "releaseInfo": "2024",
-   "description": "Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026",
+   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
    "genres": [
-    "comedy"
+    "crime",
+    "mystery",
+    "drama",
+    "thriller"
    ]
   },
   {
-   "id": "tt32375763",
+   "id": "tt7441658",
    "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "releaseInfo": "2026",
-   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+   "name": "Black Clover",
+   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+   "background": "https://images.metahub.space/background/medium/tt7441658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+   "releaseInfo": "2017",
+   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
    "genres": [
     "action",
-    "crime",
-    "drama",
-    "thriller",
-    "adventure"
-   ]
-  },
-  {
-   "id": "tt14218830",
-   "type": "series",
-   "name": "Abbott Elementary",
-   "poster": "https://images.metahub.space/poster/medium/tt14218830/img",
-   "background": "https://images.metahub.space/background/medium/tt14218830/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
-   "releaseInfo": "2021",
-   "description": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
-   "genres": [
-    "comedy"
+    "anime",
+    "adventure",
+    "fantasy",
+    "science-fiction"
    ]
   },
   {
@@ -122,14 +96,44 @@
    ]
   },
   {
-   "id": "tt40197357",
+   "id": "tt32268630",
    "type": "series",
-   "name": "Scrubs",
-   "poster": "https://images.metahub.space/poster/medium/tt40197357/img",
-   "background": "https://images.metahub.space/background/medium/tt40197357/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40197357/img",
-   "releaseInfo": "2026",
-   "description": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
+   "name": "Sheriff Country",
+   "poster": "https://images.metahub.space/poster/medium/tt32268630/img",
+   "background": "https://images.metahub.space/background/medium/tt32268630/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32268630/img",
+   "releaseInfo": "2025",
+   "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+   "genres": [
+    "drama",
+    "crime"
+   ]
+  },
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "releaseInfo": "2022",
+   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+   "genres": [
+    "fantasy",
+    "action",
+    "adventure",
+    "drama"
+   ]
+  },
+  {
+   "id": "tt31589662",
+   "type": "series",
+   "name": "Georgie & Mandy's First Marriage",
+   "poster": "https://images.metahub.space/poster/medium/tt31589662/img",
+   "background": "https://images.metahub.space/background/medium/tt31589662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
+   "releaseInfo": "2024",
+   "description": "Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
    "genres": [
     "comedy"
    ]
