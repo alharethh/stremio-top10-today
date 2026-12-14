@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-   "background": "https://images.metahub.space/background/medium/tt16358384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-   "releaseInfo": "2022",
-   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "genres": [
-    "crime",
-    "drama",
-    "comedy"
-   ]
-  },
-  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -28,6 +13,21 @@
     "crime",
     "drama",
     "mystery"
+   ]
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022",
+   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
    ]
   },
   {
@@ -64,6 +64,35 @@
    ]
   },
   {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "releaseInfo": "2022",
+   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+   "genres": [
+    "fantasy",
+    "action",
+    "adventure",
+    "drama"
+   ]
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "releaseInfo": "2022",
+   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+   "genres": [
+    "drama"
+   ]
+  },
+  {
    "id": "tt7441658",
    "type": "series",
    "name": "Black Clover",
@@ -81,64 +110,6 @@
    ]
   },
   {
-   "id": "tt11379026",
-   "type": "series",
-   "name": "Ghosts",
-   "poster": "https://images.metahub.space/poster/medium/tt11379026/img",
-   "background": "https://images.metahub.space/background/medium/tt11379026/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11379026/img",
-   "releaseInfo": "2021",
-   "description": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
-   "genres": [
-    "comedy",
-    "fantasy",
-    "science-fiction"
-   ]
-  },
-  {
-   "id": "tt32268630",
-   "type": "series",
-   "name": "Sheriff Country",
-   "poster": "https://images.metahub.space/poster/medium/tt32268630/img",
-   "background": "https://images.metahub.space/background/medium/tt32268630/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32268630/img",
-   "releaseInfo": "2025",
-   "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
-   "genres": [
-    "drama",
-    "crime"
-   ]
-  },
-  {
-   "id": "tt7631058",
-   "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
-   "background": "https://images.metahub.space/background/medium/tt7631058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
-   "releaseInfo": "2022",
-   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-   "genres": [
-    "fantasy",
-    "action",
-    "adventure",
-    "drama"
-   ]
-  },
-  {
-   "id": "tt31589662",
-   "type": "series",
-   "name": "Georgie & Mandy's First Marriage",
-   "poster": "https://images.metahub.space/poster/medium/tt31589662/img",
-   "background": "https://images.metahub.space/background/medium/tt31589662/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31589662/img",
-   "releaseInfo": "2024",
-   "description": "Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
-   "genres": [
-    "comedy"
-   ]
-  },
-  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -151,6 +122,35 @@
     "comedy",
     "mystery",
     "crime"
+   ]
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "releaseInfo": "2021",
+   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+   "genres": [
+    "drama",
+    "mystery",
+    "horror"
+   ]
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "releaseInfo": "1989",
+   "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+   "genres": [
+    "animation",
+    "comedy"
    ]
   }
  ]
