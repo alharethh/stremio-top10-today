@@ -30,6 +30,50 @@
    ]
   },
   {
+   "id": "tt11995650",
+   "type": "movie",
+   "name": "I Play Rocky",
+   "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
+   "releaseInfo": "2026",
+   "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+   "genres": [
+    "drama",
+    "history"
+   ]
+  },
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
+   "background": "https://images.metahub.space/background/medium/tt21357150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21357150/img",
+   "releaseInfo": "2026",
+   "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+   "genres": [
+    "science-fiction",
+    "superhero",
+    "action",
+    "adventure"
+   ]
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+   "background": "https://images.metahub.space/background/medium/tt31378509/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
+   "releaseInfo": "2026",
+   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "genres": [
+    "science-fiction",
+    "adventure"
+   ]
+  },
+  {
    "id": "tt38973703",
    "type": "movie",
    "name": "Proxies",
@@ -72,21 +116,6 @@
    ]
   },
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-   "background": "https://images.metahub.space/background/medium/tt33764258/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
-   "releaseInfo": "2026",
-   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "genres": [
-    "adventure",
-    "fantasy",
-    "action"
-   ]
-  },
-  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -101,47 +130,18 @@
    ]
   },
   {
-   "id": "tt31378509",
+   "id": "tt33764258",
    "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-   "background": "https://images.metahub.space/background/medium/tt31378509/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
+   "name": "The Odyssey",
+   "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
    "releaseInfo": "2026",
-   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
    "genres": [
-    "science-fiction",
-    "adventure"
-   ]
-  },
-  {
-   "id": "tt22084616",
-   "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
-   "background": "https://images.metahub.space/background/medium/tt22084616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
-   "releaseInfo": "2026",
-   "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-   "genres": [
-    "science-fiction",
-    "action",
     "adventure",
-    "superhero"
-   ]
-  },
-  {
-   "id": "tt11995650",
-   "type": "movie",
-   "name": "I Play Rocky",
-   "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
-   "background": "https://images.metahub.space/background/medium/tt11995650/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
-   "releaseInfo": "2026",
-   "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-   "genres": [
-    "drama",
-    "history"
+    "fantasy",
+    "action"
    ]
   }
  ]
