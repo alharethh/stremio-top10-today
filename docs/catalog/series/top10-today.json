@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021",
+   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "genres": [
+    "comedy",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -16,6 +31,22 @@
    ]
   },
   {
+   "id": "tt7491982",
+   "type": "series",
+   "name": "FBI",
+   "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
+   "background": "https://images.metahub.space/background/medium/tt7491982/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7491982/img",
+   "releaseInfo": "2018",
+   "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+   "genres": [
+    "crime",
+    "drama",
+    "action",
+    "adventure"
+   ]
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -28,6 +59,19 @@
     "crime",
     "drama",
     "comedy"
+   ]
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "releaseInfo": "2022",
+   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+   "genres": [
+    "drama"
    ]
   },
   {
@@ -48,19 +92,17 @@
    ]
   },
   {
-   "id": "tt26598805",
+   "id": "tt35515227",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "name": "CIA",
+   "poster": "https://images.metahub.space/poster/medium/tt35515227/img",
+   "background": "https://images.metahub.space/background/medium/tt35515227/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
    "releaseInfo": "2026",
-   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "description": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and roguish CIA case officer Colin Glass. Together they work covert operations in New York, uncovering international plots, terrorist cells, and geopolitical secrets.",
    "genres": [
     "crime",
-    "mystery",
-    "drama",
-    "thriller"
+    "drama"
    ]
   },
   {
@@ -80,66 +122,6 @@
    ]
   },
   {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "releaseInfo": "2022",
-   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-   "genres": [
-    "drama"
-   ]
-  },
-  {
-   "id": "tt7441658",
-   "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-   "background": "https://images.metahub.space/background/medium/tt7441658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-   "releaseInfo": "2017",
-   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
-   "genres": [
-    "action",
-    "anime",
-    "adventure",
-    "fantasy",
-    "science-fiction"
-   ]
-  },
-  {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021",
-   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "genres": [
-    "comedy",
-    "mystery",
-    "crime"
-   ]
-  },
-  {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "releaseInfo": "2021",
-   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-   "genres": [
-    "drama",
-    "mystery",
-    "horror"
-   ]
-  },
-  {
    "id": "tt0096697",
    "type": "series",
    "name": "The Simpsons",
@@ -151,6 +133,22 @@
    "genres": [
     "animation",
     "comedy"
+   ]
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026",
+   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "genres": [
+    "crime",
+    "mystery",
+    "drama",
+    "thriller"
    ]
   }
  ]

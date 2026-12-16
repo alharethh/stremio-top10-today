@@ -30,19 +30,44 @@
    ]
   },
   {
-   "id": "tt16995302",
+   "id": "tt38973703",
    "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "name": "Proxies",
+   "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
    "releaseInfo": "2026",
-   "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+   "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
    "genres": [
-    "holiday",
-    "comedy",
-    "family",
-    "fantasy",
+    "thriller"
+   ]
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+   "background": "https://images.metahub.space/background/medium/tt15239678/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
+   "releaseInfo": "2024",
+   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+   "genres": [
+    "science-fiction",
+    "adventure"
+   ]
+  },
+  {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+   "background": "https://images.metahub.space/background/medium/tt35866986/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "releaseInfo": "2026",
+   "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+   "genres": [
+    "crime",
+    "thriller",
     "action"
    ]
   },
@@ -62,31 +87,31 @@
    ]
   },
   {
-   "id": "tt35866986",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "How to Rob a Bank",
-   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-   "background": "https://images.metahub.space/background/medium/tt35866986/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
-   "releaseInfo": "2026",
-   "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+   "name": "Dune",
+   "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+   "background": "https://images.metahub.space/background/medium/tt1160419/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
+   "releaseInfo": "2021",
+   "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
    "genres": [
-    "crime",
-    "thriller",
-    "action"
+    "science-fiction",
+    "adventure"
    ]
   },
   {
-   "id": "tt45368240",
+   "id": "tt31378509",
    "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "name": "Dune: Part Three",
+   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+   "background": "https://images.metahub.space/background/medium/tt31378509/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
    "releaseInfo": "2026",
-   "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
    "genres": [
-    "documentary"
+    "science-fiction",
+    "adventure"
    ]
   },
   {
@@ -106,45 +131,17 @@
    ]
   },
   {
-   "id": "tt38973703",
+   "id": "tt11995650",
    "type": "movie",
-   "name": "Proxies",
-   "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "name": "I Play Rocky",
+   "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
    "releaseInfo": "2026",
-   "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+   "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
    "genres": [
-    "thriller"
-   ]
-  },
-  {
-   "id": "tt2056785",
-   "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-   "releaseInfo": "2026",
-   "description": "After her baby brother is abducted by a murder of crows, a headstrong teenager and her unlikely companion must risk everything by entering a darkly magical forest teeming with talking animals, bandits, and powerful forces to bring him home.",
-   "genres": [
-    "animation",
-    "fantasy",
-    "adventure"
-   ]
-  },
-  {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-   "background": "https://images.metahub.space/background/medium/tt15239678/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
-   "releaseInfo": "2024",
-   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-   "genres": [
-    "science-fiction",
-    "adventure"
+    "drama",
+    "history"
    ]
   }
  ]
