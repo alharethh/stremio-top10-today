@@ -30,6 +30,21 @@
    ]
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022",
+   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
+   ]
+  },
+  {
    "id": "tt15203646",
    "type": "series",
    "name": "Bad Monkey",
@@ -59,34 +74,32 @@
    ]
   },
   {
-   "id": "tt16358384",
+   "id": "tt0239195",
    "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-   "background": "https://images.metahub.space/background/medium/tt16358384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-   "releaseInfo": "2022",
-   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "name": "Survivor",
+   "poster": "https://images.metahub.space/poster/medium/tt0239195/img",
+   "background": "https://images.metahub.space/background/medium/tt0239195/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
+   "releaseInfo": "2000",
+   "description": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for “Immunity”, forcing the other tribe to attend “Tribal Council”, where they must vote off one of their players.",
    "genres": [
-    "crime",
-    "drama",
-    "comedy"
+    "reality"
    ]
   },
   {
-   "id": "tt7491982",
+   "id": "tt26598805",
    "type": "series",
-   "name": "FBI",
-   "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
-   "background": "https://images.metahub.space/background/medium/tt7491982/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7491982/img",
-   "releaseInfo": "2018",
-   "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026",
+   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
    "genres": [
     "crime",
+    "mystery",
     "drama",
-    "action",
-    "adventure"
+    "thriller"
    ]
   },
   {
@@ -102,20 +115,6 @@
     "fantasy",
     "action",
     "adventure",
-    "drama"
-   ]
-  },
-  {
-   "id": "tt35515227",
-   "type": "series",
-   "name": "CIA",
-   "poster": "https://images.metahub.space/poster/medium/tt35515227/img",
-   "background": "https://images.metahub.space/background/medium/tt35515227/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35515227/img",
-   "releaseInfo": "2026",
-   "description": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and roguish CIA case officer Colin Glass. Together they work covert operations in New York, uncovering international plots, terrorist cells, and geopolitical secrets.",
-   "genres": [
-    "crime",
     "drama"
    ]
   },
@@ -137,19 +136,17 @@
    ]
   },
   {
-   "id": "tt26598805",
+   "id": "tt31510819",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "releaseInfo": "2026",
-   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "name": "MobLand",
+   "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+   "background": "https://images.metahub.space/background/medium/tt31510819/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
+   "releaseInfo": "2025",
+   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
    "genres": [
-    "crime",
-    "mystery",
     "drama",
-    "thriller"
+    "crime"
    ]
   }
  ]
