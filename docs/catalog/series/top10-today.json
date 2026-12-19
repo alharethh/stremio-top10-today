@@ -1,35 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021",
-   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "genres": [
-    "comedy",
-    "mystery",
-    "crime"
-   ]
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "releaseInfo": "2025",
-   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-   "genres": [
-    "comedy",
-    "drama"
-   ]
-  },
-  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -45,20 +16,6 @@
    ]
   },
   {
-   "id": "tt15203646",
-   "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "releaseInfo": "2024",
-   "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "genres": [
-    "comedy",
-    "crime"
-   ]
-  },
-  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -71,19 +28,6 @@
     "crime",
     "drama",
     "mystery"
-   ]
-  },
-  {
-   "id": "tt0239195",
-   "type": "series",
-   "name": "Survivor",
-   "poster": "https://images.metahub.space/poster/medium/tt0239195/img",
-   "background": "https://images.metahub.space/background/medium/tt0239195/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
-   "releaseInfo": "2000",
-   "description": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for “Immunity”, forcing the other tribe to attend “Tribal Council”, where they must vote off one of their players.",
-   "genres": [
-    "reality"
    ]
   },
   {
@@ -103,6 +47,97 @@
    ]
   },
   {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021",
+   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "genres": [
+    "comedy",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "releaseInfo": "2026",
+   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+   "genres": [
+    "action",
+    "crime",
+    "drama",
+    "thriller",
+    "adventure"
+   ]
+  },
+  {
+   "id": "tt0239195",
+   "type": "series",
+   "name": "Survivor",
+   "poster": "https://images.metahub.space/poster/medium/tt0239195/img",
+   "background": "https://images.metahub.space/background/medium/tt0239195/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
+   "releaseInfo": "2000",
+   "description": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for “Immunity”, forcing the other tribe to attend “Tribal Council”, where they must vote off one of their players.",
+   "genres": [
+    "reality"
+   ]
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2026",
+   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
+   ]
+  },
+  {
+   "id": "tt26743760",
+   "type": "series",
+   "name": "The Apothecary Diaries",
+   "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
+   "background": "https://images.metahub.space/background/medium/tt26743760/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26743760/img",
+   "releaseInfo": "2023",
+   "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+   "genres": [
+    "anime",
+    "drama",
+    "history",
+    "mystery"
+   ]
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "releaseInfo": "2021",
+   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+   "genres": [
+    "drama",
+    "mystery",
+    "horror"
+   ]
+  },
+  {
    "id": "tt7631058",
    "type": "series",
    "name": "The Lord of the Rings: The Rings of Power",
@@ -116,37 +151,6 @@
     "action",
     "adventure",
     "drama"
-   ]
-  },
-  {
-   "id": "tt12324366",
-   "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
-   "background": "https://images.metahub.space/background/medium/tt12324366/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12324366/img",
-   "releaseInfo": "2023",
-   "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-   "genres": [
-    "action",
-    "adventure",
-    "drama",
-    "fantasy",
-    "family"
-   ]
-  },
-  {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand",
-   "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
-   "background": "https://images.metahub.space/background/medium/tt31510819/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
-   "releaseInfo": "2025",
-   "description": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "genres": [
-    "drama",
-    "crime"
    ]
   }
  ]
