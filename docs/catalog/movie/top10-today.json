@@ -45,6 +45,36 @@
    ]
   },
   {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "releaseInfo": "2026",
+   "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "genres": [
+    "animation",
+    "science-fiction",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+   "background": "https://images.metahub.space/background/medium/tt15239678/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
+   "releaseInfo": "2024",
+   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+   "genres": [
+    "science-fiction",
+    "adventure"
+   ]
+  },
+  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -60,14 +90,14 @@
    ]
   },
   {
-   "id": "tt15239678",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-   "background": "https://images.metahub.space/background/medium/tt15239678/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
-   "releaseInfo": "2024",
-   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+   "name": "Dune",
+   "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+   "background": "https://images.metahub.space/background/medium/tt1160419/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
+   "releaseInfo": "2021",
+   "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
    "genres": [
     "science-fiction",
     "adventure"
@@ -89,20 +119,6 @@
    ]
   },
   {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Dune",
-   "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
-   "background": "https://images.metahub.space/background/medium/tt1160419/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
-   "releaseInfo": "2021",
-   "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
-   "genres": [
-    "science-fiction",
-    "adventure"
-   ]
-  },
-  {
    "id": "tt38973703",
    "type": "movie",
    "name": "Proxies",
@@ -116,32 +132,18 @@
    ]
   },
   {
-   "id": "tt37593192",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
-   "background": "https://images.metahub.space/background/medium/tt37593192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-   "releaseInfo": "2026",
-   "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+   "releaseInfo": "1990",
+   "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
    "genres": [
     "comedy",
-    "action"
-   ]
-  },
-  {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
-   "background": "https://images.metahub.space/background/medium/tt34385689/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-   "releaseInfo": "2026",
-   "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-   "genres": [
-    "crime",
-    "drama",
-    "thriller"
+    "family",
+    "holiday"
    ]
   }
  ]

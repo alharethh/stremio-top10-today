@@ -47,6 +47,35 @@
    ]
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2026",
+   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
+   ]
+  },
+  {
+   "id": "tt32268630",
+   "type": "series",
+   "name": "Sheriff Country",
+   "poster": "https://images.metahub.space/poster/medium/tt32268630/img",
+   "background": "https://images.metahub.space/background/medium/tt32268630/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32268630/img",
+   "releaseInfo": "2025",
+   "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+   "genres": [
+    "drama",
+    "crime"
+   ]
+  },
+  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -59,6 +88,38 @@
     "comedy",
     "mystery",
     "crime"
+   ]
+  },
+  {
+   "id": "tt7441658",
+   "type": "series",
+   "name": "Black Clover",
+   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+   "background": "https://images.metahub.space/background/medium/tt7441658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+   "releaseInfo": "2017",
+   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+   "genres": [
+    "action",
+    "anime",
+    "adventure",
+    "fantasy",
+    "science-fiction"
+   ]
+  },
+  {
+   "id": "tt6151526",
+   "type": "series",
+   "name": "The Rainmaker",
+   "poster": "https://images.metahub.space/poster/medium/tt6151526/img",
+   "background": "https://images.metahub.space/background/medium/tt6151526/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6151526/img",
+   "releaseInfo": "2025",
+   "description": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
+   "genres": [
+    "drama",
+    "mystery",
+    "suspense"
    ]
   },
   {
@@ -79,50 +140,6 @@
    ]
   },
   {
-   "id": "tt0239195",
-   "type": "series",
-   "name": "Survivor",
-   "poster": "https://images.metahub.space/poster/medium/tt0239195/img",
-   "background": "https://images.metahub.space/background/medium/tt0239195/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
-   "releaseInfo": "2000",
-   "description": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for “Immunity”, forcing the other tribe to attend “Tribal Council”, where they must vote off one of their players.",
-   "genres": [
-    "reality"
-   ]
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "releaseInfo": "2026",
-   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-   "genres": [
-    "crime",
-    "drama",
-    "comedy"
-   ]
-  },
-  {
-   "id": "tt26743760",
-   "type": "series",
-   "name": "The Apothecary Diaries",
-   "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
-   "background": "https://images.metahub.space/background/medium/tt26743760/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26743760/img",
-   "releaseInfo": "2023",
-   "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
-   "genres": [
-    "anime",
-    "drama",
-    "history",
-    "mystery"
-   ]
-  },
-  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -135,22 +152,6 @@
     "drama",
     "mystery",
     "horror"
-   ]
-  },
-  {
-   "id": "tt7631058",
-   "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
-   "background": "https://images.metahub.space/background/medium/tt7631058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
-   "releaseInfo": "2022",
-   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-   "genres": [
-    "fantasy",
-    "action",
-    "adventure",
-    "drama"
    ]
   }
  ]
