@@ -1,21 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-   "background": "https://images.metahub.space/background/medium/tt16358384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-   "releaseInfo": "2022",
-   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "genres": [
-    "crime",
-    "drama",
-    "comedy"
-   ]
-  },
-  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -28,6 +13,21 @@
     "crime",
     "drama",
     "mystery"
+   ]
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022",
+   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
    ]
   },
   {
@@ -62,17 +62,20 @@
    ]
   },
   {
-   "id": "tt32268630",
+   "id": "tt7441658",
    "type": "series",
-   "name": "Sheriff Country",
-   "poster": "https://images.metahub.space/poster/medium/tt32268630/img",
-   "background": "https://images.metahub.space/background/medium/tt32268630/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32268630/img",
-   "releaseInfo": "2025",
-   "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+   "name": "Black Clover",
+   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+   "background": "https://images.metahub.space/background/medium/tt7441658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+   "releaseInfo": "2017",
+   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
    "genres": [
-    "drama",
-    "crime"
+    "action",
+    "anime",
+    "adventure",
+    "fantasy",
+    "science-fiction"
    ]
   },
   {
@@ -91,52 +94,30 @@
    ]
   },
   {
-   "id": "tt7441658",
+   "id": "tt4406178",
    "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-   "background": "https://images.metahub.space/background/medium/tt7441658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-   "releaseInfo": "2017",
-   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "releaseInfo": "2022",
+   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
    "genres": [
-    "action",
-    "anime",
-    "adventure",
-    "fantasy",
-    "science-fiction"
+    "drama"
    ]
   },
   {
-   "id": "tt6151526",
+   "id": "tt32268630",
    "type": "series",
-   "name": "The Rainmaker",
-   "poster": "https://images.metahub.space/poster/medium/tt6151526/img",
-   "background": "https://images.metahub.space/background/medium/tt6151526/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6151526/img",
+   "name": "Sheriff Country",
+   "poster": "https://images.metahub.space/poster/medium/tt32268630/img",
+   "background": "https://images.metahub.space/background/medium/tt32268630/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32268630/img",
    "releaseInfo": "2025",
-   "description": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
+   "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
    "genres": [
     "drama",
-    "mystery",
-    "suspense"
-   ]
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "releaseInfo": "2026",
-   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-   "genres": [
-    "action",
-    "crime",
-    "drama",
-    "thriller",
-    "adventure"
+    "crime"
    ]
   },
   {
@@ -152,6 +133,22 @@
     "drama",
     "mystery",
     "horror"
+   ]
+  },
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "releaseInfo": "2022",
+   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+   "genres": [
+    "fantasy",
+    "action",
+    "adventure",
+    "drama"
    ]
   }
  ]
