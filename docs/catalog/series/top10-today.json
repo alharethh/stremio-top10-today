@@ -16,6 +16,19 @@
    ]
   },
   {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "releaseInfo": "2022",
+   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+   "genres": [
+    "drama"
+   ]
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -47,38 +60,6 @@
    ]
   },
   {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "releaseInfo": "2026",
-   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-   "genres": [
-    "crime",
-    "drama",
-    "comedy"
-   ]
-  },
-  {
-   "id": "tt7441658",
-   "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-   "background": "https://images.metahub.space/background/medium/tt7441658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-   "releaseInfo": "2017",
-   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
-   "genres": [
-    "action",
-    "anime",
-    "adventure",
-    "fantasy",
-    "science-fiction"
-   ]
-  },
-  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -94,30 +75,46 @@
    ]
   },
   {
-   "id": "tt4406178",
+   "id": "tt0096697",
    "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "releaseInfo": "2022",
-   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "releaseInfo": "1989",
+   "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
    "genres": [
-    "drama"
+    "animation",
+    "comedy"
    ]
   },
   {
-   "id": "tt32268630",
+   "id": "tt10946316",
    "type": "series",
-   "name": "Sheriff Country",
-   "poster": "https://images.metahub.space/poster/medium/tt32268630/img",
-   "background": "https://images.metahub.space/background/medium/tt32268630/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32268630/img",
+   "name": "The Institute",
+   "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
    "releaseInfo": "2025",
-   "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
    "genres": [
+    "mystery",
+    "science-fiction"
+   ]
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2026",
+   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+   "genres": [
+    "crime",
     "drama",
-    "crime"
+    "comedy"
    ]
   },
   {
