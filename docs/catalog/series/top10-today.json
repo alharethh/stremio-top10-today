@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021",
+   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "genres": [
+    "comedy",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -13,19 +28,6 @@
     "crime",
     "drama",
     "mystery"
-   ]
-  },
-  {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "releaseInfo": "2022",
-   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-   "genres": [
-    "drama"
    ]
   },
   {
@@ -44,6 +46,19 @@
    ]
   },
   {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "releaseInfo": "2022",
+   "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+   "genres": [
+    "drama"
+   ]
+  },
+  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -54,24 +69,8 @@
    "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
    "genres": [
     "crime",
-    "mystery",
     "drama",
-    "thriller"
-   ]
-  },
-  {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021",
-   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "genres": [
-    "comedy",
-    "mystery",
-    "crime"
+    "mystery"
    ]
   },
   {
@@ -86,20 +85,6 @@
    "genres": [
     "animation",
     "comedy"
-   ]
-  },
-  {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
-   "background": "https://images.metahub.space/background/medium/tt10946316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
-   "releaseInfo": "2025",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "genres": [
-    "mystery",
-    "science-fiction"
    ]
   },
   {
@@ -118,18 +103,31 @@
    ]
   },
   {
-   "id": "tt11041332",
+   "id": "tt31710249",
    "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "releaseInfo": "2021",
-   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "releaseInfo": "2025",
+   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
    "genres": [
-    "drama",
+    "comedy",
+    "drama"
+   ]
+  },
+  {
+   "id": "tt10946316",
+   "type": "series",
+   "name": "The Institute",
+   "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "releaseInfo": "2025",
+   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+   "genres": [
     "mystery",
-    "horror"
+    "science-fiction"
    ]
   },
   {
@@ -142,10 +140,10 @@
    "releaseInfo": "2022",
    "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
    "genres": [
-    "fantasy",
     "action",
     "adventure",
-    "drama"
+    "drama",
+    "fantasy"
    ]
   }
  ]
