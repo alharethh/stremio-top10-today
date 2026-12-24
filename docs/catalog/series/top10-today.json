@@ -1,6 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026",
+   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "genres": [
+    "crime",
+    "drama",
+    "mystery"
+   ]
+  },
+  {
    "id": "tt11691774",
    "type": "series",
    "name": "Only Murders in the Building",
@@ -13,6 +28,20 @@
     "comedy",
     "mystery",
     "crime"
+   ]
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "releaseInfo": "2025",
+   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+   "genres": [
+    "comedy",
+    "drama"
    ]
   },
   {
@@ -31,6 +60,20 @@
    ]
   },
   {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "releaseInfo": "2024",
+   "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "genres": [
+    "comedy",
+    "crime"
+   ]
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -43,6 +86,21 @@
     "crime",
     "drama",
     "comedy"
+   ]
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "releaseInfo": "2026",
+   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+   "genres": [
+    "action",
+    "crime",
+    "drama"
    ]
   },
   {
@@ -59,32 +117,17 @@
    ]
   },
   {
-   "id": "tt26598805",
+   "id": "tt31812476",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "releaseInfo": "2026",
-   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "name": "Beast Games",
+   "poster": "https://images.metahub.space/poster/medium/tt31812476/img",
+   "background": "https://images.metahub.space/background/medium/tt31812476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31812476/img",
+   "releaseInfo": "2024",
+   "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
    "genres": [
-    "crime",
-    "drama",
-    "mystery"
-   ]
-  },
-  {
-   "id": "tt0096697",
-   "type": "series",
-   "name": "The Simpsons",
-   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-   "background": "https://images.metahub.space/background/medium/tt0096697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
-   "releaseInfo": "1989",
-   "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-   "genres": [
-    "animation",
-    "comedy"
+    "reality",
+    "game-show"
    ]
   },
   {
@@ -100,50 +143,6 @@
     "crime",
     "drama",
     "comedy"
-   ]
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "releaseInfo": "2025",
-   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-   "genres": [
-    "comedy",
-    "drama"
-   ]
-  },
-  {
-   "id": "tt10946316",
-   "type": "series",
-   "name": "The Institute",
-   "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
-   "background": "https://images.metahub.space/background/medium/tt10946316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
-   "releaseInfo": "2025",
-   "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-   "genres": [
-    "mystery",
-    "science-fiction"
-   ]
-  },
-  {
-   "id": "tt7631058",
-   "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
-   "background": "https://images.metahub.space/background/medium/tt7631058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
-   "releaseInfo": "2022",
-   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-   "genres": [
-    "action",
-    "adventure",
-    "drama",
-    "fantasy"
    ]
   }
  ]
