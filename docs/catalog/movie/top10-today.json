@@ -1,6 +1,35 @@
 {
  "metas": [
   {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+   "releaseInfo": "1990",
+   "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+   "genres": [
+    "comedy",
+    "family"
+   ]
+  },
+  {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "releaseInfo": "2026",
+   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "genres": [
+    "comedy",
+    "drama",
+    "crime"
+   ]
+  },
+  {
    "id": "tt21357150",
    "type": "movie",
    "name": "Avengers: Doomsday",
@@ -33,92 +62,6 @@
    ]
   },
   {
-   "id": "tt36408401",
-   "type": "movie",
-   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-   "background": "https://images.metahub.space/background/medium/tt36408401/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
-   "releaseInfo": "2026",
-   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-   "genres": [
-    "thriller",
-    "comedy",
-    "drama"
-   ]
-  },
-  {
-   "id": "tt31378509",
-   "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-   "background": "https://images.metahub.space/background/medium/tt31378509/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
-   "releaseInfo": "2026",
-   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-   "genres": [
-    "science-fiction",
-    "drama",
-    "action"
-   ]
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Home Alone",
-   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-   "background": "https://images.metahub.space/background/medium/tt0099785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
-   "releaseInfo": "1990",
-   "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-   "genres": [
-    "comedy",
-    "family"
-   ]
-  },
-  {
-   "id": "tt11995650",
-   "type": "movie",
-   "name": "I Play Rocky",
-   "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
-   "background": "https://images.metahub.space/background/medium/tt11995650/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
-   "releaseInfo": "2026",
-   "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-   "genres": [
-    "drama",
-    "history"
-   ]
-  },
-  {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-   "background": "https://images.metahub.space/background/medium/tt15239678/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
-   "releaseInfo": "2024",
-   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-   "genres": [
-    "science-fiction",
-    "adventure"
-   ]
-  },
-  {
-   "id": "tt1160419",
-   "type": "movie",
-   "name": "Dune",
-   "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
-   "background": "https://images.metahub.space/background/medium/tt1160419/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
-   "releaseInfo": "2021",
-   "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
-   "genres": [
-    "science-fiction",
-    "adventure"
-   ]
-  },
-  {
    "id": "tt16995302",
    "type": "movie",
    "name": "The Man with the Bag",
@@ -135,6 +78,20 @@
    ]
   },
   {
+   "id": "tt0097958",
+   "type": "movie",
+   "name": "National Lampoon's Christmas Vacation",
+   "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+   "background": "https://images.metahub.space/background/medium/tt0097958/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097958/img",
+   "releaseInfo": "1989",
+   "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+   "genres": [
+    "comedy",
+    "holiday"
+   ]
+  },
+  {
    "id": "tt0319343",
    "type": "movie",
    "name": "Elf",
@@ -146,6 +103,50 @@
    "genres": [
     "comedy",
     "family",
+    "fantasy"
+   ]
+  },
+  {
+   "id": "tt0104431",
+   "type": "movie",
+   "name": "Home Alone 2: Lost in New York",
+   "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+   "background": "https://images.metahub.space/background/medium/tt0104431/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0104431/img",
+   "releaseInfo": "1992",
+   "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+   "genres": [
+    "comedy",
+    "family",
+    "adventure"
+   ]
+  },
+  {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Die Hard",
+   "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+   "background": "https://images.metahub.space/background/medium/tt0095016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095016/img",
+   "releaseInfo": "1988",
+   "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
+   "genres": [
+    "action",
+    "thriller"
+   ]
+  },
+  {
+   "id": "tt0170016",
+   "type": "movie",
+   "name": "How the Grinch Stole Christmas",
+   "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
+   "background": "https://images.metahub.space/background/medium/tt0170016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0170016/img",
+   "releaseInfo": "2000",
+   "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+   "genres": [
+    "family",
+    "comedy",
     "fantasy"
    ]
   }
