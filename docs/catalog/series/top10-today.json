@@ -1,18 +1,17 @@
 {
  "metas": [
   {
-   "id": "tt26598805",
+   "id": "tt13918446",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "name": "Harry Potter",
+   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+   "background": "https://images.metahub.space/background/medium/tt13918446/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
    "releaseInfo": "2026",
-   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
    "genres": [
-    "crime",
-    "drama",
-    "mystery"
+    "science-fiction",
+    "action"
    ]
   },
   {
@@ -31,17 +30,47 @@
    ]
   },
   {
-   "id": "tt31710249",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "releaseInfo": "2025",
-   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026",
+   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
    "genres": [
-    "comedy",
-    "drama"
+    "crime",
+    "drama",
+    "mystery"
+   ]
+  },
+  {
+   "id": "tt8962124",
+   "type": "series",
+   "name": "Emily in Paris",
+   "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
+   "background": "https://images.metahub.space/background/medium/tt8962124/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
+   "releaseInfo": "2020",
+   "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+   "genres": [
+    "drama",
+    "comedy"
+   ]
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2026",
+   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
    ]
   },
   {
@@ -60,21 +89,6 @@
    ]
   },
   {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "releaseInfo": "2026",
-   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-   "genres": [
-    "action",
-    "crime",
-    "drama"
-   ]
-  },
-  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -90,60 +104,46 @@
    ]
   },
   {
-   "id": "tt15203646",
+   "id": "tt32375763",
    "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "releaseInfo": "2024",
-   "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "releaseInfo": "2026",
+   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+   "genres": [
+    "action",
+    "crime",
+    "drama"
+   ]
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "releaseInfo": "2021",
+   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+   "genres": [
+    "drama",
+    "mystery"
+   ]
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "releaseInfo": "2025",
+   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
    "genres": [
     "comedy",
-    "crime"
-   ]
-  },
-  {
-   "id": "tt8962124",
-   "type": "series",
-   "name": "Emily in Paris",
-   "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
-   "background": "https://images.metahub.space/background/medium/tt8962124/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
-   "releaseInfo": "2020",
-   "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-   "genres": [
-    "drama",
-    "comedy"
-   ]
-  },
-  {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
-   "background": "https://images.metahub.space/background/medium/tt13918446/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
-   "releaseInfo": "2026",
-   "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-   "genres": [
-    "science-fiction",
-    "action"
-   ]
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "releaseInfo": "2026",
-   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-   "genres": [
-    "crime",
-    "drama",
-    "comedy"
+    "drama"
    ]
   }
  ]
