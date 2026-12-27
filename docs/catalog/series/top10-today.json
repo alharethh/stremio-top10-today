@@ -30,21 +30,6 @@
    ]
   },
   {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "releaseInfo": "2026",
-   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-   "genres": [
-    "crime",
-    "drama",
-    "mystery"
-   ]
-  },
-  {
    "id": "tt8962124",
    "type": "series",
    "name": "Emily in Paris",
@@ -71,6 +56,37 @@
     "crime",
     "drama",
     "comedy"
+   ]
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026",
+   "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+   "genres": [
+    "crime",
+    "drama",
+    "mystery"
+   ]
+  },
+  {
+   "id": "tt7441658",
+   "type": "series",
+   "name": "Black Clover",
+   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+   "background": "https://images.metahub.space/background/medium/tt7441658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+   "releaseInfo": "2017",
+   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+   "genres": [
+    "animation",
+    "action",
+    "science-fiction",
+    "anime"
    ]
   },
   {
@@ -104,21 +120,6 @@
    ]
   },
   {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "releaseInfo": "2026",
-   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-   "genres": [
-    "action",
-    "crime",
-    "drama"
-   ]
-  },
-  {
    "id": "tt11041332",
    "type": "series",
    "name": "Yellowjackets",
@@ -133,16 +134,17 @@
    ]
   },
   {
-   "id": "tt31710249",
+   "id": "tt32375763",
    "type": "series",
-   "name": "Stick",
-   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "releaseInfo": "2025",
-   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+   "name": "12 12 12",
+   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
+   "releaseInfo": "2026",
+   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
    "genres": [
-    "comedy",
+    "action",
+    "crime",
     "drama"
    ]
   }
