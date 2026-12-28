@@ -44,21 +44,6 @@
    ]
   },
   {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "releaseInfo": "2026",
-   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-   "genres": [
-    "crime",
-    "drama",
-    "comedy"
-   ]
-  },
-  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -71,6 +56,21 @@
     "crime",
     "drama",
     "mystery"
+   ]
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2026",
+   "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
    ]
   },
   {
@@ -134,18 +134,19 @@
    ]
   },
   {
-   "id": "tt32375763",
+   "id": "tt7631058",
    "type": "series",
-   "name": "12 12 12",
-   "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-   "background": "https://images.metahub.space/background/medium/tt32375763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32375763/img",
-   "releaseInfo": "2026",
-   "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "releaseInfo": "2022",
+   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
    "genres": [
     "action",
-    "crime",
-    "drama"
+    "adventure",
+    "drama",
+    "fantasy"
    ]
   }
  ]
