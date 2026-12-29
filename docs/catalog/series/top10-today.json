@@ -44,6 +44,21 @@
    ]
   },
   {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021",
+   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "genres": [
+    "comedy",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
    "id": "tt26598805",
    "type": "series",
    "name": "Nocturne",
@@ -74,34 +89,31 @@
    ]
   },
   {
-   "id": "tt7441658",
+   "id": "tt11041332",
    "type": "series",
-   "name": "Black Clover",
-   "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-   "background": "https://images.metahub.space/background/medium/tt7441658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-   "releaseInfo": "2017",
-   "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+   "name": "Yellowjackets",
+   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "releaseInfo": "2021",
+   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
    "genres": [
-    "animation",
-    "action",
-    "science-fiction",
-    "anime"
+    "drama",
+    "mystery"
    ]
   },
   {
-   "id": "tt11691774",
+   "id": "tt0096697",
    "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021",
-   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "name": "The Simpsons",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "releaseInfo": "1989",
+   "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
    "genres": [
-    "comedy",
-    "mystery",
-    "crime"
+    "animation",
+    "comedy"
    ]
   },
   {
@@ -117,20 +129,6 @@
     "crime",
     "drama",
     "comedy"
-   ]
-  },
-  {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "releaseInfo": "2021",
-   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-   "genres": [
-    "drama",
-    "mystery"
    ]
   },
   {
