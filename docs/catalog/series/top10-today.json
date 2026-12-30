@@ -15,6 +15,21 @@
    ]
   },
   {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021",
+   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "genres": [
+    "comedy",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
@@ -44,18 +59,17 @@
    ]
   },
   {
-   "id": "tt11691774",
+   "id": "tt31710249",
    "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021",
-   "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "name": "Stick",
+   "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "releaseInfo": "2025",
+   "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
    "genres": [
     "comedy",
-    "mystery",
-    "crime"
+    "drama"
    ]
   },
   {
@@ -74,6 +88,21 @@
    ]
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022",
+   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "genres": [
+    "crime",
+    "drama",
+    "comedy"
+   ]
+  },
+  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -86,20 +115,6 @@
     "crime",
     "drama",
     "comedy"
-   ]
-  },
-  {
-   "id": "tt11041332",
-   "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "releaseInfo": "2021",
-   "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-   "genres": [
-    "drama",
-    "mystery"
    ]
   },
   {
@@ -117,34 +132,17 @@
    ]
   },
   {
-   "id": "tt16358384",
+   "id": "tt15203646",
    "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-   "background": "https://images.metahub.space/background/medium/tt16358384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-   "releaseInfo": "2022",
-   "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "name": "Bad Monkey",
+   "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "releaseInfo": "2024",
+   "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
    "genres": [
-    "crime",
-    "drama",
-    "comedy"
-   ]
-  },
-  {
-   "id": "tt7631058",
-   "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
-   "background": "https://images.metahub.space/background/medium/tt7631058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
-   "releaseInfo": "2022",
-   "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-   "genres": [
-    "action",
-    "adventure",
-    "drama",
-    "fantasy"
+    "comedy",
+    "crime"
    ]
   }
  ]
