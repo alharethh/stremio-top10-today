@@ -16,17 +16,17 @@
    ]
   },
   {
-   "id": "tt36408401",
+   "id": "tt34966140",
    "type": "movie",
-   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-   "background": "https://images.metahub.space/background/medium/tt36408401/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "name": "Focker In-Law",
+   "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+   "background": "https://images.metahub.space/background/medium/tt34966140/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
    "releaseInfo": "2026",
-   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
    "genres": [
     "comedy",
-    "crime"
+    "romance"
    ]
   },
   {
@@ -46,31 +46,31 @@
    ]
   },
   {
-   "id": "tt34966140",
+   "id": "tt36408401",
    "type": "movie",
-   "name": "Focker In-Law",
-   "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
-   "background": "https://images.metahub.space/background/medium/tt34966140/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
    "releaseInfo": "2026",
-   "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+   "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
    "genres": [
     "comedy",
-    "romance"
+    "crime"
    ]
   },
   {
-   "id": "tt38686316",
+   "id": "tt31450459",
    "type": "movie",
-   "name": "Ghost Soldier",
-   "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
-   "background": "https://images.metahub.space/background/medium/tt38686316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
+   "name": "Digger",
+   "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+   "background": "https://images.metahub.space/background/medium/tt31450459/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
    "releaseInfo": "2026",
-   "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+   "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
    "genres": [
-    "action",
-    "thriller"
+    "comedy",
+    "drama"
    ]
   },
   {
@@ -88,17 +88,33 @@
    ]
   },
   {
-   "id": "tt31450459",
+   "id": "tt38686316",
    "type": "movie",
-   "name": "Digger",
-   "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-   "background": "https://images.metahub.space/background/medium/tt31450459/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
+   "name": "Ghost Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+   "background": "https://images.metahub.space/background/medium/tt38686316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
    "releaseInfo": "2026",
-   "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
    "genres": [
-    "comedy",
-    "drama"
+    "action",
+    "thriller",
+    "war"
+   ]
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+   "background": "https://images.metahub.space/background/medium/tt31378509/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
+   "releaseInfo": "2026",
+   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "genres": [
+    "science-fiction",
+    "drama",
+    "action"
    ]
   },
   {
@@ -118,32 +134,19 @@
    ]
   },
   {
-   "id": "tt31378509",
+   "id": "tt22084616",
    "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-   "background": "https://images.metahub.space/background/medium/tt31378509/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
    "releaseInfo": "2026",
-   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
    "genres": [
     "science-fiction",
-    "drama",
-    "action"
-   ]
-  },
-  {
-   "id": "tt15239678",
-   "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-   "background": "https://images.metahub.space/background/medium/tt15239678/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
-   "releaseInfo": "2024",
-   "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-   "genres": [
-    "science-fiction",
-    "adventure"
+    "action",
+    "adventure",
+    "superhero"
    ]
   }
  ]
