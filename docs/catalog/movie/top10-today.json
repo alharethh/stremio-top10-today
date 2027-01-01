@@ -88,36 +88,6 @@
    ]
   },
   {
-   "id": "tt38686316",
-   "type": "movie",
-   "name": "Ghost Soldier",
-   "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
-   "background": "https://images.metahub.space/background/medium/tt38686316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
-   "releaseInfo": "2026",
-   "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-   "genres": [
-    "action",
-    "thriller",
-    "war"
-   ]
-  },
-  {
-   "id": "tt31378509",
-   "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-   "background": "https://images.metahub.space/background/medium/tt31378509/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
-   "releaseInfo": "2026",
-   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-   "genres": [
-    "science-fiction",
-    "drama",
-    "action"
-   ]
-  },
-  {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
@@ -134,6 +104,21 @@
    ]
   },
   {
+   "id": "tt38686316",
+   "type": "movie",
+   "name": "Ghost Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+   "background": "https://images.metahub.space/background/medium/tt38686316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
+   "releaseInfo": "2026",
+   "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+   "genres": [
+    "action",
+    "thriller",
+    "war"
+   ]
+  },
+  {
    "id": "tt22084616",
    "type": "movie",
    "name": "Spider-Man: Brand New Day",
@@ -147,6 +132,21 @@
     "action",
     "adventure",
     "superhero"
+   ]
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
+   "releaseInfo": "2026",
+   "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "genres": [
+    "adventure",
+    "action",
+    "fantasy"
    ]
   }
  ]
